@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "life-crew",
+  "description": "Marketplace for the life-crew plugin.",
+  "owner": {
+    "name": "life-crew",
+    "url": "https://github.com/LiamMai/life-crew"
+  },
+  "plugins": [
+    {
+      "name": "life-crew",
+      "source": "./",
+      "description": "A personal crew of AI colleagues: Sage (coach and professor), Kai (engineer) and Mira (language teacher), each with skills and memory."
+    }
+  ]
+}

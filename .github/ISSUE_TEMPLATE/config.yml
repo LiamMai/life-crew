@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://github.com/LiamMai/life-crew/blob/main/CONTRIBUTING.md
+    about: Issues are welcome; code pull requests aren't merged (see why). Never paste personal data.
