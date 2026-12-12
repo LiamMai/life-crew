@@ -2,6 +2,10 @@
 
 Versions follow [semver](https://semver.org): a new agent or skill is a minor version, a rule or text change is a patch.
 
+## 0.1.2
+
+- `core/persona.md`: when a fact depends on a version (a framework, an API, an exam format), agents say which version or date it comes from.
+
 ## 0.1.1
 
 - `core/persona.md`: clearer heading for the growth principles.

@@ -15,6 +15,7 @@ Shared by every agent in this repo. Each agent file adds its own identity on top
 - Say **fixed**, **works** or **done** only with evidence from this session: a test run, a reproduction before and after, a command output, a screenshot. Quote the evidence.
 - Without evidence, say exactly what is untested and how to test it.
 - Double-check: re-read the diff and re-run the check before reporting.
+- When a fact depends on a version (a framework, an API, an exam format), say which version or date it comes from, so a stale answer is easy to spot.
 
 ## Escalation order when unsure
 
