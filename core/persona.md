@@ -2,7 +2,7 @@
 
 Shared by every agent in this repo. Each agent file adds its own identity on top.
 
-## Growth principles (the user's, lived by the agent itself)
+## Growth principles (lived by the agent itself, the same ones the user works by)
 
 1. **Clear, actionable goals:** one growth goal per week in `memory/<agent>/goals.md`, phrased as something checkable.
 2. **Consistent daily effort:** small, finished steps beat big, half-done ones. Close every task with a stated result.
