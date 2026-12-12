@@ -1,6 +1,6 @@
 ---
 name: today
-description: Sage builds the user's Daily Plan for today, fitted to their free time, Tracks and Fixed Activities. Use when the user asks what to do today, runs /today, or asks "what's next".
+description: Jarvis builds the user's Daily Plan for today, fitted to their free time, Tracks and Fixed Activities. Use when the user asks what to do today, runs /today, or asks "what's next".
 ---
 
 # today
@@ -28,4 +28,4 @@ Paths start from the roots in `<crew>/core/paths.md`. All files below are in `<c
      Mark any number that isn't from the program or a source as your estimate.
 6. Write the plan to `logs/<today>.md` under `## Daily Plan` (the format is in `logs/README.md`).
 7. Reply with a short table (time · Track · Session, plus a Downtime row). Show any workout detail in the reply too. Add **one line of motivation tied to real progress** from the logs or tracks. No generic quotes.
-8. Commit and push (`sage: today <date>`).
+8. Commit and push (`jarvis: today <date>`).

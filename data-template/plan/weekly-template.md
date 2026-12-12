@@ -1,6 +1,6 @@
 # Weekly template
 
-<!-- Sage builds this with you during onboarding, from crew.config.md. Each Daily Plan starts from the row for its weekday. Times are examples. -->
+<!-- Jarvis builds this with you during onboarding, from crew.config.md. Each Daily Plan starts from the row for its weekday. Times are examples. -->
 
 ## Weekdays
 

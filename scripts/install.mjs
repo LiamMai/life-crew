@@ -91,7 +91,7 @@ if (dataArg) {
     file: (s) => path.join(data, ".claude", "skills", s.name, "SKILL.md"),
     render: (s) =>
       `---\nname: ${s.name}\ndescription: ${yamlString(s.description)}\n---\n\n<!-- ${MARK} from life-crew/skills/${s.name}/SKILL.md; rerun to refresh -->\n\n` +
-      `Find the \`<crew>\` root (the life-crew repo: the folder holding \`core/paths.md\` and \`agents/sage.md\`; try \`../life-crew\`) as \`<crew>/core/paths.md\` says. ` +
+      `Find the \`<crew>\` root (the life-crew repo: the folder holding \`core/paths.md\` and \`agents/jarvis.md\`; try \`../life-crew\`) as \`<crew>/core/paths.md\` says. ` +
       `Then read \`<crew>/skills/${s.name}/SKILL.md\` in full and follow it. If life-crew is not attached to this session, ask the user to add it and stop.\n`,
   });
 }

@@ -77,4 +77,4 @@ When the learner starts a language with no reference here:
 1. Write `references/<language>.md` in the shape of `english.md`: exams and levels (CEFR or the language's own scale), what tends to be hard and why, sources. Keep it learner-neutral.
 2. Make `<crew-data>/memory/mira/<language>/profile.md` from the profile template: goal, exam, first language, and the first-language contrasts that will cause traps (with a source).
 3. Run a placement check first: 20 minutes, with reading, listening and a short spoken or written sample.
-4. Then tell the user about adding the language as a Track; whether to add it is Sage's call with the user.
+4. Then tell the user about adding the language as a Track; whether to add it is Jarvis's call with the user.

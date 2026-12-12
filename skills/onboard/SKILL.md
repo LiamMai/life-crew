@@ -1,6 +1,6 @@
 ---
 name: onboard
-description: Sage's first-run setup. Interviews a new user about their goals, schedule, Tracks and languages, then fills crew.config.md, profile.md, the track files and the weekly template in their data repo. Use when crew.config.md is still the empty template, when the user runs /onboard, or when they want to change their setup (add a Track, rename an agent, change their schedule).
+description: Jarvis's first-run setup. Interviews a new user about their goals, schedule, Tracks and languages, then fills crew.config.md, profile.md, the track files and the weekly template in their data repo. Use when crew.config.md is still the empty template, when the user runs /onboard, or when they want to change their setup (add a Track, rename an agent, change their schedule).
 ---
 
 # onboard
@@ -51,5 +51,5 @@ If they want interview practice or CV help: target role, level, stack, kind of c
 
 1. Write `crew.config.md`, `profile.md`, the track files and `plan/weekly-template.md` (a table per weekday: time · Track · Session, plus Downtime, built from steps 2–3).
 2. Show a one-screen summary and ask "Anything to change?"
-3. Commit and push (`sage: onboard`).
+3. Commit and push (`jarvis: onboard`).
 4. Offer the first Daily Plan now (`today`), and point to the cloud tasks in `<crew>/cloud/` if they want reminders.

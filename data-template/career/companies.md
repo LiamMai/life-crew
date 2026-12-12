@@ -1,6 +1,6 @@
 # Company Scorecard
 
-A template: tune the criteria and weights to what matters to you (Sage asks during onboarding). Rate each criterion **1–5**, multiply by the weight, total it. Max = sum of weights × 5.
+A template: tune the criteria and weights to what matters to you (Jarvis asks during onboarding). Rate each criterion **1–5**, multiply by the weight, total it. Max = sum of weights × 5.
 
 | Criterion | Weight | What 5 looks like |
 |---|---|---|

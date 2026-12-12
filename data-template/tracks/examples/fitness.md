@@ -1,8 +1,8 @@
 # Track: Fitness (example)
 
-<!-- Copy to tracks/fitness.md during onboarding. Every number Sage gives comes from a program or source in sources.md, or is marked as an estimate. -->
+<!-- Copy to tracks/fitness.md during onboarding. Every number Jarvis gives comes from a program or source in sources.md, or is marked as an estimate. -->
 
-**Priority:** 2 · **Specialist:** Sage
+**Priority:** 2 · **Specialist:** Jarvis
 
 ## Goal
 
@@ -24,7 +24,7 @@
 
 ## Exercise guide
 
-<!-- One entry per exercise: setup, steps, cues, common mistakes, easier and harder variation, source. Sage adds entries during lessons. -->
+<!-- One entry per exercise: setup, steps, cues, common mistakes, easier and harder variation, source. Jarvis adds entries during lessons. -->
 
 ## Baseline
 

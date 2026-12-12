@@ -1,6 +1,6 @@
 # Track: <language> (example)
 
-<!-- Copy to tracks/<language>.md during onboarding. Mira owns the teaching sections; Sage owns time. -->
+<!-- Copy to tracks/<language>.md during onboarding. Mira owns the teaching sections; Jarvis owns time. -->
 
 **Priority:** 1 · **Specialist:** Mira · **Learner profile:** `memory/mira/<language>/profile.md`
 
@@ -14,7 +14,7 @@
 
 ## Session shape
 
-<!-- Example weekday Session (45 min): Mixed Round 10 min → Fix (one Point, lesson Fix mode) 15 min → Drill (Point Round) 10 min → Apply (reading or listening set) 10 min. Mira proposes changes; Sage applies them at the Weekly Review. -->
+<!-- Example weekday Session (45 min): Mixed Round 10 min → Fix (one Point, lesson Fix mode) 15 min → Drill (Point Round) 10 min → Apply (reading or listening set) 10 min. Mira proposes changes; Jarvis applies them at the Weekly Review. -->
 
 ## Current
 

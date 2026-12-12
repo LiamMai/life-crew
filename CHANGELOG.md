@@ -4,7 +4,7 @@ Versions follow [semver](https://semver.org): a new agent or skill is a minor ve
 
 ## 0.1.0
 
-- First public version: Sage (coach and professor), Kai (senior full-stack engineer) and Mira (language teacher).
-- Sage's skills: `onboard`, `today`, `checkin`, `weekly-review`, `lesson`, `mistake`, `interview`, `experience`.
+- First public version: Jarvis (coach and professor), Kai (senior full-stack engineer) and Mira (language teacher).
+- Jarvis's skills: `onboard`, `today`, `checkin`, `weekly-review`, `lesson`, `mistake`, `interview`, `experience`.
 - Kai's skills: `backend`, `frontend`, `system-design`. Mira's skills: `language-teaching`, `test-review`.
 - `data-template/` for a private data repo; `scripts/install.mjs` for Claude Code, Copilot, Codex and Cursor, with `--data` for web sessions; scheduled-task templates in `cloud/`.

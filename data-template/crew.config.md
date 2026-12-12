@@ -1,8 +1,8 @@
 # Crew config
 
-<!-- TEMPLATE: Sage's `onboard` skill fills this in with you. While this line is here, the crew runs onboarding first. -->
+<!-- TEMPLATE: Jarvis's `onboard` skill fills this in with you. While this line is here, the crew runs onboarding first. -->
 
-Everything about you that the crew needs to plan. The agents read this at the start of every task. Change it any time, or ask Sage to ("I now work Saturdays").
+Everything about you that the crew needs to plan. The agents read this at the start of every task. Change it any time, or ask Jarvis to ("I now work Saturdays").
 
 ## Engine
 
@@ -39,7 +39,7 @@ Everything about you that the crew needs to plan. The agents read this at the st
 
 | Role | Name | Active |
 |---|---|---|
-| Coach and professor | Sage | yes |
+| Coach and professor | Jarvis | yes |
 | Engineer | Kai | <!-- yes if you have a technical Track or code work --> |
 | Language teacher | Mira | <!-- yes if you have a language Track --> |
 

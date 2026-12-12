@@ -1,4 +1,4 @@
-# Sage's lessons
+# Jarvis's lessons
 
 One file per lesson: `YYYY-MM-DD-<slug>.md`. Write one when the first fix failed or the real cause differed from the first guess.
 
@@ -16,4 +16,4 @@ area: <the Track or skill involved>
 One line, phrased as a check you can run.
 ```
 
-Same root cause twice → a permanent rule in `memory/sage/rules.md`, linking both lessons.
+Same root cause twice → a permanent rule in `memory/jarvis/rules.md`, linking both lessons.

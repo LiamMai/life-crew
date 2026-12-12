@@ -1,6 +1,6 @@
 # Profile
 
-<!-- Filled by Sage during onboarding and kept up to date by Check-ins. Facts only; plans live in tracks/ and plan/. -->
+<!-- Filled by Jarvis during onboarding and kept up to date by Check-ins. Facts only; plans live in tracks/ and plan/. -->
 
 _Last updated: _
 

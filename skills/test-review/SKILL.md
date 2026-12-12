@@ -41,4 +41,4 @@ Then the **summary**: mistakes grouped by cause, ranked by how many points each 
 
 ## 5. Close
 
-Reply with: the score and its change vs noise, the top 3 causes with one fix each, the Points opened or reset, and a proposal for next week's practice plan (marked "for the Weekly Review"; Sage applies it after the user approves). Commit each file change and push (`mira: test-review <date>`).
+Reply with: the score and its change vs noise, the top 3 causes with one fix each, the Points opened or reset, and a proposal for next week's practice plan (marked "for the Weekly Review"; Jarvis applies it after the user approves). Commit each file change and push (`mira: test-review <date>`).

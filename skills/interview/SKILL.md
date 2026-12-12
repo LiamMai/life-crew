@@ -46,6 +46,6 @@ Then:
 2. **Weak spots** (max 3), each one line, phrased as a topic to study.
 3. Write `career/interviews/YYYY-MM-DD.md` (add `-2` if one exists): role played, company, each question + answer summary + scores + key fix, verdict, weak spots. The Weekly Review turns weak spots repeated in 2+ sessions into `lesson` topics.
 4. If the user told a new project detail or story, add it to `career/projects.md` / `career/stories.md` (anonymised, see the `experience` skill).
-5. Commit and push (`sage: interview <date>`).
+5. Commit and push (`jarvis: interview <date>`).
 
 Never use Downtime for this, and never run past about 30 minutes unless the user asks.

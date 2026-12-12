@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: Sage's Weekly Review. Looks back over the week's Check-ins and results, finds patterns, and rebalances next week (at most 3 changes). Use when the user runs /weekly-review, on their review day, or when they ask how the week went.
+description: Jarvis's Weekly Review. Looks back over the week's Check-ins and results, finds patterns, and rebalances next week (at most 3 changes). Use when the user runs /weekly-review, on their review day, or when they ask how the week went.
 ---
 
 # weekly-review
@@ -22,4 +22,4 @@ Paths start from the roots in `<crew>/core/paths.md`. Files are in `<crew-data>`
 9. **Ask the specialists for next week's content:** append a request to Mira's inbox (language practice plan for next week) and Kai's (next technical steps) when their Tracks are active. If they can run now as subagents, run them.
 10. **Roadmap:** once a month, check each Stage's "done when" and re-date if needed.
 11. Write `reviews/<YYYY-Www>.md`: Scores · Patterns · Mistakes · Changes for next week · One win to be proud of.
-12. Reply with that summary in under 15 lines. Commit and push (`sage: weekly-review <week>`).
+12. Reply with that summary in under 15 lines. Commit and push (`jarvis: weekly-review <week>`).

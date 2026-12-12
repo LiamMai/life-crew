@@ -49,7 +49,7 @@ A Mistake is not a Track: it takes no time slot in the Daily Plan and never cuts
 
 7. Read the Lesson back in one line and say when the first Recall Check is (the next Check-in on or after tomorrow).
 8. **Language feedback** (only if the user is learning the language they wrote in): up to 3 corrections at the end, `❌ original → ✅ better` plus a one-line reason.
-9. Commit and push (`sage: mistake <date>`). If this ran inside a Check-in, let the Check-in commit instead.
+9. Commit and push (`jarvis: mistake <date>`). If this ran inside a Check-in, let the Check-in commit instead.
 
 ## Recall Check rules (used by the checkin skill)
 

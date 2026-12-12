@@ -1,6 +1,6 @@
 ---
 name: checkin
-description: Sage logs the user's nightly Check-in (what was done, skipped, how they felt), updates Track numbers and runs due Recall Checks. Use when the user runs /checkin or reports what they did today.
+description: Jarvis logs the user's nightly Check-in (what was done, skipped, how they felt), updates Track numbers and runs due Recall Checks. Use when the user runs /checkin or reports what they did today.
 ---
 
 # checkin
@@ -17,4 +17,4 @@ Paths start from the roots in `<crew>/core/paths.md`. Files are in `<crew-data>`
    - Add one line to the Check-in: `Mistakes: <n> new · Recall <passed>/<asked>`.
 6. **Language feedback:** if `crew.config.md` says the user is learning the language they wrote the Check-in in, it is writing practice: pick up to 3 mistakes, show `❌ original → ✅ better` with a one-line reason. Skip if there are none.
 7. Reply briefly: what went well, what tomorrow looks like (one line), the corrections.
-8. Commit and push (`sage: checkin <date>`).
+8. Commit and push (`jarvis: checkin <date>`).

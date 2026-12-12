@@ -1,6 +1,6 @@
 # Logs
 
-One file per day: `logs/YYYY-MM-DD.md`, written by Sage.
+One file per day: `logs/YYYY-MM-DD.md`, written by Jarvis.
 
 ```markdown
 # YYYY-MM-DD (Weekday)

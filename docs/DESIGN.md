@@ -3,7 +3,7 @@
 ## 1. What this is
 
 A crew of AI agents, each a colleague with a personality, skills and memory in git:
-- **Sage:** coach and professor. Plans each day around the user's Tracks, runs check-ins, weekly reviews, lessons, mistake reviews, mock interviews and CV help.
+- **Jarvis:** coach and professor. Plans each day around the user's Tracks, runs check-ins, weekly reviews, lessons, mistake reviews, mock interviews and CV help.
 - **Kai:** senior full-stack engineer. Code, review, debugging, system design.
 - **Mira:** language teacher. Research-based method for any language and any exam.
 
@@ -37,8 +37,8 @@ Why: users can pull engine updates without merge conflicts in their own data, an
 
 ## 6. Who decides what
 
-- Sage decides **when and how much** (Daily Plan, Minimum, Session length, Weekly Review changes).
-- Specialists decide **what a Session contains** in their area and write their teaching data. Strategy changes are proposals; Sage applies them after the user approves.
+- Jarvis decides **when and how much** (Daily Plan, Minimum, Session length, Weekly Review changes).
+- Specialists decide **what a Session contains** in their area and write their teaching data. Strategy changes are proposals; Jarvis applies them after the user approves.
 - Agents talk through each other's `inbox.md`.
 
 ## 7. Privacy

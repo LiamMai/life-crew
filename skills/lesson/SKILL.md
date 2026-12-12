@@ -61,7 +61,7 @@ If no topic is given, pick the next one: the next unchecked step in an open path
    - **Coding labs** keep their own ladder: idea → doc link → pseudocode → review.
    - If the user is learning the language they answer in, correct it.
 6. **Save to the map** (table above): tick the steps done, add or update concept rows with today's check result (✅ / ½ / ❌).
-7. **Review sheet + log.** Write or update `notes/<track>/<topic-slug>.md`: header with date and score → a self-test with hidden answers in `<details>` → the rules → the traps, tagged with the user's real mistakes → sources. For topics outside a Track, put the sheet in `learn/<topic-slug>/`. Add a row to the Track's lesson log (date, topic, steps done, check score, weak spots, sheet link). Commit and push (`sage: lesson <topic>`, or the specialist's prefix).
+7. **Review sheet + log.** Write or update `notes/<track>/<topic-slug>.md`: header with date and score → a self-test with hidden answers in `<details>` → the rules → the traps, tagged with the user's real mistakes → sources. For topics outside a Track, put the sheet in `learn/<topic-slug>/`. Add a row to the Track's lesson log (date, topic, steps done, check score, weak spots, sheet link). Commit and push (`jarvis: lesson <topic>`, or the specialist's prefix).
 
 ## Rules
 

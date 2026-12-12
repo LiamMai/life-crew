@@ -1,6 +1,6 @@
 # Track: Tech skill (example)
 
-<!-- Copy to tracks/tech.md during onboarding. Kai owns the content of technical Sessions; Sage owns time. -->
+<!-- Copy to tracks/tech.md during onboarding. Kai owns the content of technical Sessions; Jarvis owns time. -->
 
 **Priority:** 3 · **Specialist:** Kai
 
@@ -22,7 +22,7 @@
 
 ## Progress
 
-<!-- Kai and Sage log here: date, what was done, what was learned, score of any quiz. -->
+<!-- Kai and Jarvis log here: date, what was done, what was learned, score of any quiz. -->
 
 | Date | What | Result | Next |
 |---|---|---|---|

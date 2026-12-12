@@ -9,7 +9,7 @@ One long-running improvement area, such as a language, fitness or a technical sk
 _Avoid_: Subject, goal, category
 
 **Daily Plan**:
-The concrete list of Sessions Sage proposes for one day, fitted to that day's free time.
+The concrete list of Sessions Jarvis proposes for one day, fitted to that day's free time.
 _Avoid_: Schedule, todo list, agenda
 
 **Session**:
@@ -29,7 +29,7 @@ A protected block in every Daily Plan for whatever the user enjoys; not a Sessio
 _Avoid_: Free time, rest, break, me time
 
 **Fixed Activity**:
-A recurring commitment outside the Tracks (a team sport, a class, family time) listed in `crew.config.md`. Sage plans around it, and a Track may say what it replaces (for example, no strength training on a sport day).
+A recurring commitment outside the Tracks (a team sport, a class, family time) listed in `crew.config.md`. Jarvis plans around it, and a Track may say what it replaces (for example, no strength training on a sport day).
 _Avoid_: Event, appointment
 
 **Focus Course**:
