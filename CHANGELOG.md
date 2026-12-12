@@ -2,6 +2,10 @@
 
 Versions follow [semver](https://semver.org): a new agent or skill is a minor version, a rule or text change is a patch.
 
+## 0.1.1
+
+- `core/persona.md`: clearer heading for the growth principles.
+
 ## 0.1.0
 
 - First public version: Jarvis (coach and professor), Kai (senior full-stack engineer) and Mira (language teacher).
