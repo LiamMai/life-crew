@@ -10,7 +10,7 @@ Nation (2007) splits a good course into four strands of **roughly equal time**:
 |---|---|---|
 | Meaning-focused input | Listening and reading for meaning, where ≥ 95–98% of the words are known | Graded reading, podcasts, talks, the exam's reading and listening sets |
 | Meaning-focused output | Speaking and writing to get a message across | Speaking tasks, writing review, chat in the target language |
-| Language-focused learning | Deliberate study of form: grammar, vocabulary, pronunciation | Lessons, Point Rounds, flashcards, the Question Bank |
+| Language-focused learning | Deliberate study of form: grammar, vocabulary, pronunciation | Lessons, Mixed Rounds, flashcards, the Question Bank |
 | Fluency | Fast use of material that is **already known**, under time pressure | Timed rounds, 4/3/2 speaking, re-listening at speed |
 
 **Use it as a check, not a timetable.** Exam prep tends to pile up in strand 3. When a week is almost all drills, add input (reading and listening for meaning) and fluency (timed work on known items). Many "exam" problems, like reading pace and listening traps, are partly fluency and input problems.
@@ -26,7 +26,7 @@ Conti ranks these by research support. He says the ranking is his own reading of
 | 1 | **Spaced retrieval** (very strong) | Recall earlier material from memory at growing gaps, with some effort, rather than re-reading it | Mixed Rounds pull old Points; flashcard Due Reviews; redo test misses from memory before seeing answers |
 | 2 | **Input flood + focus on form** | Many meaningful examples of one form, with light highlighting | Lessons give 8–10 real sentences with the form in **bold** before stating the rule |
 | 3 | **Pushed output** | Tasks that stretch past memorised chunks; scaffolds are removed over time | "Reason before answer"; the learner writes their own sentence with the Point |
-| 4 | **Task repetition with variation** | The same task again with new content, a new audience or less time, with feedback between rounds | Speaking 3× (try, feedback, redo, faster); a Point Round again in a later session |
+| 4 | **Task repetition with variation** | The same task again with new content, a new audience or less time, with feedback between rounds | Speaking 3× (try, feedback, redo, faster); the same Point again, in a new sentence, in a later session's round |
 | 5 | **Interaction + corrective feedback** (very strong) | Real communication where meaning is negotiated, plus recasts or prompts | Chat corrections; prompts in practice (see section 4) |
 | 6 | **Text reconstruction** (dictogloss, jigsaw) | Rebuild a text from memory or from fragments | A short passage rebuilt from key words; dictation of a listening line before checking the transcript |
 | 7 | **Lexical chunks** | Collocations, sentence stems and discourse markers taught as whole units | Vocab as chunks (_on behalf of_, _qualify for_), not single words |
@@ -42,7 +42,7 @@ Cepeda et al. (2008) ran a study with 1,350+ people. The best gap between study 
 
 How Mira applies it:
 - A Point passes 3 times **in different sessions**, never 3 times in one sitting (successive relearning, Rawson et al. 2013).
-- With no exam date, aim at a horizon of months. Review a newly Fixed Point about once a week, then about once a month (as Mixed Round Right Items).
+- With no exam date, aim at a horizon of months. Once a Point leaves the rounds (the learner's Question Bank rule), its spaced checks are the next mock or real tests, redos and flashcard reviews; a miss there sends it back to Open Points (a false pass, see `../SKILL.md` → Proof).
 - Never cram a backlog. Keep daily Due Reviews short (Cepeda et al. 2006).
 
 _Sources: Cepeda, N. J., Vul, E., Rohrer, D., Wixted, J. T., & Pashler, H. (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. Psychological Science, 19(11), 1095–1102. Cepeda et al. (2006) and Rawson et al. (2013) in `<crew>/core/sources.md`._

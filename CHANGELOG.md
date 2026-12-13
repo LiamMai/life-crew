@@ -10,6 +10,7 @@ Versions follow [semver](https://semver.org): a new agent or skill is a minor ve
 - Kai: secrets files stay closed in every task; states the assumed situation before a recommendation; stops at the system view and hands AI design to Ren; the system-design spoiler gate runs before any case file is opened (`memory/kai/case-progress.md`).
 - Mira: round rules come only from the learner's question bank and week plan; a Point is fixed only when the next real or mock test has no miss on it; a lean start step; proposals and hand-offs to Kai and Ren.
 - `data-template/`: Ren's memory, `plan/proposals.md`, `plan/history.md`, `tracks/examples/ai.md`, `evals/`.
+- Glossary, Mira's method notes and the question-bank and language templates: a Point becomes a Reminder Point after it is right in 3 different sessions since its last miss; the Point Round and Right Items are retired; the rules are written once, in the Question Bank.
 - `skills/backend/references/dotnet.md`: nullable reference types, middleware for cross-cutting concerns, when to use which pattern, `using`/`await using`.
 
 ## 0.1.2
