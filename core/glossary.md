@@ -17,7 +17,7 @@ One timed block of work on a single Track inside a Daily Plan.
 _Avoid_: Task, slot, lesson
 
 **Minimum**:
-The smallest Session of the top-priority Track that happens every day, even on a bad day; never dropped. Its content is defined in that Track's file.
+The smallest work of the top-priority Track that happens every day, even on a bad day; never dropped. Its content is defined in one place, that Track's file, and it is always the first steps of that Track's Session (a short warm-up before it may drop). Frozen: no Daily Plan, Weekly Review or agent may redefine it, move it behind other steps, or excuse it; only the user changes it. Logged in its parts; ✅ only when every part happened.
 _Avoid_: Daily streak, quota
 
 **Missed Session**:
@@ -51,7 +51,7 @@ The user's short nightly report of what they actually did, skipped, and how they
 _Avoid_: Update, report, log
 
 **Weekly Review**:
-The look-back over the week's Check-ins and results that rebalances the next week's Daily Plans. Its day is set in `crew.config.md`.
+The look-back over the week's Check-ins and results that rebalances the next week's Daily Plans. Its day is set in `crew.config.md`. Named by the ISO week it looks back on (`reviews/<YYYY-Www>.md`); its changes apply to the next week.
 _Avoid_: Retro, summary
 
 ## Technical
@@ -83,7 +83,7 @@ Practice on one part or section of the exam rather than a full Mock Test.
 _Avoid_: Mini test, exercise
 
 **Point**:
-One grammar rule, or one word or collocation, that the learner missed. It stays open until Fixed: 8/10 in a Point Round, in 3 different sessions.
+One grammar rule, or one word or collocation, that the learner missed. It stays an Open Point until the learner gets it right (answer + reason) in a set number of different sessions since the last miss (3 by default); then it becomes a Reminder Point. The rule is written once, in the Question Bank's "Rules".
 _Avoid_: Leak (a Leak is the wider group), topic
 
 **Leak**:
@@ -91,15 +91,15 @@ A group of related Points that keeps costing marks, ranked on the Leak list in t
 _Avoid_: Weakness, gap
 
 **Question Bank**:
-The file (`notes/<language>/question-bank.md`) that keeps every practice item the learner answered: Open Points, Right Items and Fixed Points.
+The file (`notes/<language>/question-bank.md`) that keeps every practice item the learner answered: Open Points and Reminder Points. Its "Rules" section is the only place the pass rule and round rules are written.
 _Avoid_: Mistake list, error log (a Mistake Review is something else)
 
-**Point Round**:
-10 new questions on one Open Point; 8/10 means the Point passes that session.
-_Avoid_: Drill (a Part Drill is exam practice)
+**Reminder Point**:
+A Point the learner got right in enough different sessions. It gets no more round questions; a miss anywhere (a mock or real test, a redo, a drill) sends it back to Open Points.
+_Avoid_: Fixed Point, Point Round (older terms)
 
 **Mixed Round**:
-A short round of Open Points and Right Items mixed together and timed; usually the start of a language Session and the core of the Minimum.
+The timed round of a language Session: Open Points plus a few new Points, answer + reason. Its size, timing and target are set in the language Track's current week; its first questions are usually part of the Minimum.
 _Avoid_: Quiz, review round
 
 **Vocab Backlog**:

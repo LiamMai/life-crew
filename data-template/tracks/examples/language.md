@@ -14,7 +14,7 @@
 
 ## Session shape
 
-<!-- Example weekday Session (45 min): Mixed Round 10 min → Fix (one Point, lesson Fix mode) 15 min → Drill (Point Round) 10 min → Apply (reading or listening set) 10 min. Mira proposes changes; Jarvis applies them at the Weekly Review. -->
+<!-- Example weekday Session (45 min): flashcard Due Reviews 10 min → Mixed Round 10 min (these two = the Minimum) → Fix (one Point, lesson Fix mode) 15 min → Apply (reading or listening set) 10 min. Mira proposes changes; Jarvis applies them at the Weekly Review. -->
 
 ## Current
 

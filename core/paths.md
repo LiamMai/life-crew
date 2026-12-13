@@ -34,6 +34,9 @@ The same `<crew-data>` is written from every machine and from the web, so git is
 | Skills | `<crew>/skills/<skill>/SKILL.md` |
 | An agent's memory | `<crew-data>/memory/<agent>/` (`rules.md`, `inbox.md`, `goals.md`, `lessons/`) |
 | Mira's learner profile per language | `<crew-data>/memory/mira/<language>/profile.md` |
+| Ren's reviews and held-out eval cases | `<crew-data>/memory/ren/reviews/`, `<crew-data>/memory/ren/held-out/<agent>.md` |
+| Eval cases per agent (the method: `<crew>/evals/README.md`) | `<crew-data>/evals/<agent>/cases.md` |
+| Proposals from the specialists | `<crew-data>/plan/proposals.md` |
 | Tracks, plans, logs, reviews | `<crew-data>/tracks/`, `<crew-data>/plan/`, `<crew-data>/logs/`, `<crew-data>/reviews/` |
 | Mistakes, notes, learning maps, career | `<crew-data>/mistakes/`, `<crew-data>/notes/`, `<crew-data>/learn/`, `<crew-data>/career/` |
 
@@ -41,8 +44,11 @@ The same `<crew-data>` is written from every machine and from the web, so git is
 
 | Writer | Allowed targets in `<crew-data>` | Commit prefix |
 |---|---|---|
-| Jarvis | everything except `memory/kai/` and `memory/mira/` (he may append to their `inbox.md`) | `jarvis: ` |
+| Jarvis | everything except `memory/kai/`, `memory/mira/` and `memory/ren/` (he may append to their `inbox.md`) | `jarvis: ` |
 | Kai | `memory/kai/**` · `mistakes/` (in the `mistake` skill's format) · the progress section of the tech track in `tracks/` | `kai: ` |
 | Mira | `memory/mira/**` · `notes/<language>/**` · `vocab/**` · in the language track: test history rows, diagnosis entries and the leak list · `mistakes/`. Strategy, session shape and practice plan: **propose only**; Jarvis applies them at the weekly review after the user approves | `mira: ` |
+| Ren | `memory/ren/**` · `evals/**` · any agent's `memory/<agent>/inbox.md` (append a request only) · `notes/ai/**` · the progress section of the AI track in `tracks/` · `mistakes/`. Changes to another agent, a skill or `core/` in `<crew>`, or to other `<crew-data>` files: **propose only**, applied after the user approves | `ren: ` |
+| Kai, Mira | may also append a request to `memory/ren/inbox.md` | their own prefix |
+| Kai, Mira, Ren | may also append a proposal to `plan/proposals.md` (one line: date, from, change, evidence, review it's for) | their own prefix |
 
 Each write is its own commit and is pushed at the end of the task. Every other change, in any repo, happens only when the user asks for it in the current request.

@@ -8,7 +8,7 @@ description: Jarvis builds the user's Daily Plan for today, fitted to their free
 Paths start from the roots in `<crew>/core/paths.md`. All files below are in `<crew-data>` unless they start with `<crew>`.
 
 1. Run `date` to get today's date and weekday.
-2. Read `crew.config.md` (Tracks and priority, work hours, Fixed Activities, Downtime minimum, bedtime), `plan/weekly-template.md`, `profile.md`, the 3 most recent `logs/*.md`, the latest `reviews/*.md` (if any), and the "Current" section of each `tracks/*.md`.
+2. Read `crew.config.md` (Tracks and priority, work hours, Fixed Activities, Downtime minimum, bedtime), `plan/weekly-template.md`, `profile.md`, the 3 most recent `logs/*.md`, the latest `reviews/*.md` (if any), and only the current sections of each `tracks/*.md` (the newest "This week", Current plan, Progress). Never `plan/history.md`.
 3. If `logs/<today>.md` already has a Daily Plan, show it (updated if the user reported a change) instead of making a new one.
 4. Start from the weekly template for this weekday, then adjust:
    - Apply the latest Weekly Review's changes.
@@ -19,7 +19,8 @@ Paths start from the roots in `<crew>/core/paths.md`. All files below are in `<c
    - If a Track has no Baseline yet and today is a Session for it, today's Session **is** the Baseline test.
 5. Make every Session concrete: what exactly to do, how long, and where. Never a bare topic name.
    - Take the content from the Track file's current plan (for a language Track, the day's row in its practice plan; for a course, the next open Checkpoint of the current Assignment). If a Session was missed, drop it; don't move its row to another day. If the row is missing, build one from the Track's rules and say so.
-   - A specialist's Track (language → Mira, technical → Kai) follows their latest notes in the Track file; you only fit it to the time.
+   - The order comes from the weekly template (the Minimum first). A specialist's Track (language → Mira, technical → Kai, AI → Ren) takes its content from their latest notes in the Track file; you only fit it to the time.
+   - AI Track (if the user has one): the next step in its **Progress** line, from Ren's curriculum (for example "a tool-calling loop with one tool and a stop condition; prediction first"). Ren runs the Session; if Ren can't be started, read `<crew>/agents/ren.md` and follow it.
    - **Fitness Sessions:** never just a list of names. In the table row write a short title, and put the full workout in a `### <Track> detail (<time>, <minutes>)` section under the table:
      1. **Warm-up:** each move with its dose (reps or minutes).
      2. **Main work:** a table with one row per exercise: exercise + variation (and load or tempo) · **sets × reps** (or seconds, per side when one-sided) · rest · a "Stop when" cue for max or test sets.

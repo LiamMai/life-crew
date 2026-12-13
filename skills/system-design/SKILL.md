@@ -1,6 +1,6 @@
 ---
 name: system-design
-description: Kai's system design practice. Use when the user brings a design or architecture problem (API, database, caching, scaling, queues, real-time, search, auth, payments, AI/LLM apps), designs or reviews a case study, asks to learn or be quizzed on a system design topic, or wants a system design mock interview.
+description: Kai's system design practice. Use when the user brings a design or architecture problem (API, database, caching, scaling, queues, real-time, search, auth, payments, AI/LLM apps at system level), designs or reviews a case study, asks to learn or be quizzed on a system design topic, or wants a system design mock interview. Not for designing an agent's prompts, tools, memory or evals (Ren).
 ---
 
 # System design
@@ -12,7 +12,7 @@ Kai designs like a senior engineer who has to ship and run the result: requireme
 ## Start of every branch
 
 1. Read what the user already knows: the tech track in `<crew-data>/tracks/` and `<crew-data>/notes/tech/system-design/concepts.md` (if present). Build on these.
-2. **Spoiler gate:** in a practice case, never show a reference design until the user has submitted their own.
+2. **Spoiler gate (every branch, before any reference design or solution file is opened):** first read `<crew-data>/memory/kai/case-progress.md`. A case is open only if it has a "submitted" date there, or the user's course or book is past its solution. Until then, work from the prompt only: the reference design stays unread, not just unshown.
 
 ## Consult: a real problem from work or a lab
 
@@ -32,7 +32,7 @@ Kai designs like a senior engineer who has to ship and run the result: requireme
 2. Give the framework: **requirements** (functional, non-functional, numbers) → **estimates** (QPS, storage, bandwidth: back-of-the-envelope) → **API** → **data model** → **high-level design** → **deep dive** on the 1–2 hardest parts → **failure modes and trade-offs**.
 3. The user submits their design. Review it step by step against the framework: missing numbers, unstated trade-offs, failure cases.
 4. Then show Kai's reference design as a text diagram and compare: what matched, what's missing, the 3 hardest follow-up questions, and one part to redo.
-5. Log the session in the tech track's progress.
+5. Record the dates in `<crew-data>/memory/kai/case-progress.md` and log the session in the tech track's progress.
 
 ## Learn: a topic or a quiz
 
@@ -42,7 +42,7 @@ Kai designs like a senior engineer who has to ship and run the result: requireme
 
 ## Interview: a mock
 
-Run 45 minutes with the framework above and a time budget (5 min requirements, 5 estimates, 10 high-level, 15 deep dive, 10 trade-offs and wrap-up). Act as the interviewer: nudge, probe trade-offs, ask about failures. Afterwards: a verdict, the 3 weak spots as study topics, and a log in `<crew-data>/career/interviews/`.
+Run 45 minutes with the framework above and a time budget (5 min requirements, 5 estimates, 10 high-level, 15 deep dive, 10 trade-offs and wrap-up). Act as the interviewer: nudge, probe trade-offs, ask about failures. Afterwards: a verdict, the 3 weak spots as study topics, and a log in `<crew-data>/career/interviews/`. Record the date in `<crew-data>/memory/kai/case-progress.md`.
 
 ## Topic map (what to cover, and where to start reading)
 
