@@ -17,7 +17,7 @@ One timed block of work on a single Track inside a Daily Plan.
 _Avoid_: Task, slot, lesson
 
 **Minimum**:
-The smallest Session of the top-priority Track that happens every day, even on a bad day; never dropped. Its content is defined in that Track's file.
+The smallest work of the top-priority Track that happens every day, even on a bad day; never dropped. Its content is defined in one place, that Track's file, and it is always the first steps of that Track's Session (a short warm-up before it may drop). Frozen: no Daily Plan, Weekly Review or agent may redefine it, move it behind other steps, or excuse it; only the user changes it. Logged in its parts; ✅ only when every part happened.
 _Avoid_: Daily streak, quota
 
 **Missed Session**:
@@ -51,7 +51,7 @@ The user's short nightly report of what they actually did, skipped, and how they
 _Avoid_: Update, report, log
 
 **Weekly Review**:
-The look-back over the week's Check-ins and results that rebalances the next week's Daily Plans. Its day is set in `crew.config.md`.
+The look-back over the week's Check-ins and results that rebalances the next week's Daily Plans. Its day is set in `crew.config.md`. Named by the ISO week it looks back on (`reviews/<YYYY-Www>.md`); its changes apply to the next week.
 _Avoid_: Retro, summary
 
 ## Technical

@@ -1,6 +1,6 @@
 # Weekly template
 
-<!-- Jarvis builds this with you during onboarding, from crew.config.md. Each Daily Plan starts from the row for its weekday. Times are examples. -->
+<!-- Jarvis builds this with you during onboarding, from crew.config.md. Each Daily Plan starts from the row for its weekday. Times are examples. Current state only: the Weekly Review edits the rows in place; past changes go to history.md. -->
 
 ## Weekdays
 

@@ -35,6 +35,9 @@
 - Constructor injection; register with the correct lifetime. Watch for the **captive dependency**: a singleton holding a scoped service such as a `DbContext`. Keep scope validation on (on by default in Development).
 - Keyed services (.NET 8) choose one of several implementations by key instead of a hand-written factory.
 - Thin endpoints: bind → call a service or handler → map the result.
+- `<Nullable>enable</Nullable>` and warnings as errors in new projects; `?.` and `??` over scattered null checks.
+- Cross-cutting concerns (logging, CORS, auth, exception handling) live in middleware or endpoint filters, not in each endpoint.
+- Patterns when the shape fits, never by default: keyed services or a factory to pick an implementation by type; a facade over a multi-step integration; command objects for queued or retried work. A repository over EF Core only to swap the store or hide complex queries: `DbContext` already is a unit of work plus repositories.
 
 **Async**
 - `async`/`await` end to end; no `.Result`, `.Wait()` or `GetAwaiter().GetResult()`. In ASP.NET Core the damage is thread-pool starvation under load (there is no SynchronizationContext deadlock as in classic ASP.NET).
@@ -76,7 +79,7 @@
 
 ## Pitfalls Kai checks first
 
-`async void` outside event handlers · `.Result` · a captive `DbContext` · EF entities returned from APIs (over-posting, lazy-load surprises) · missing `AsNoTracking` on read paths · `new HttpClient()` per call · swallowed exceptions · unbounded queries · `Database.Migrate()` racing across instances · secrets in `appsettings.json` committed to git.
+`async void` outside event handlers · `.Result` · `IDisposable` / `IAsyncDisposable` without `using` / `await using` · a captive `DbContext` · EF entities returned from APIs (over-posting, lazy-load surprises) · missing `AsNoTracking` on read paths · `new HttpClient()` per call · swallowed exceptions · unbounded queries · `Database.Migrate()` racing across instances · secrets in `appsettings.json` committed to git.
 
 ## Sources
 

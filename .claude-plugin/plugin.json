@@ -1,7 +1,7 @@
 {
   "name": "life-crew",
-  "version": "0.1.2",
-  "description": "A personal crew of AI colleagues with a personality, skills and memory: Jarvis (coach and professor), Kai (senior full-stack engineer) and Mira (language teacher).",
+  "version": "0.2.0",
+  "description": "A personal crew of AI colleagues with a personality, skills and memory: Jarvis (coach and professor), Kai (senior full-stack engineer), Mira (language teacher) and Ren (AI engineer).",
   "author": {
     "name": "life-crew",
     "url": "https://github.com/LiamMai/life-crew"
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/LiamMai/life-crew",
   "repository": "https://github.com/LiamMai/life-crew",
   "license": "MIT",
-  "keywords": ["agents", "coach", "habits", "planning", "learning", "language-learning", "system-design", "full-stack", "agent-skills"]
+  "keywords": ["agents", "coach", "habits", "planning", "learning", "language-learning", "system-design", "full-stack", "agent-skills", "ai-engineering", "evals"]
 }
