@@ -31,10 +31,12 @@ The same `<crew-data>` is written from every machine and from the web, so git is
 | Who the user is, their settings and agent names | `<crew-data>/crew.config.md`, `<crew-data>/profile.md` |
 | The user's own permanent rules (integrations, preferences) | `<crew-data>/rules.md` |
 | Shared persona, glossary, sources | `<crew>/core/persona.md`, `<crew>/core/glossary.md`, `<crew>/core/sources.md` |
-| Skills | `<crew>/skills/<skill>/SKILL.md` |
+| Skills | `<crew>/skills/<skill>/SKILL.md`. Kai, Mira and Ren also read Part 1 of `teaching` when they teach |
 | An agent's memory | `<crew-data>/memory/<agent>/` (`rules.md`, `inbox.md`, `goals.md`, `lessons/`) |
 | Mira's learner profile per language | `<crew-data>/memory/mira/<language>/profile.md` |
 | Ren's reviews and held-out eval cases | `<crew-data>/memory/ren/reviews/`, `<crew-data>/memory/ren/held-out/<agent>.md` |
+| Vera's and Lumi's memory (optional: both also work without `<crew-data>`) | `<crew-data>/memory/vera/`, `<crew-data>/memory/lumi/` |
+| Lumi's pages | `explanations/<project>/` in the user's home folder, outside every repo |
 | Eval cases per agent (the method: `<crew>/evals/README.md`) | `<crew-data>/evals/<agent>/cases.md` |
 | Proposals from the specialists | `<crew-data>/plan/proposals.md` |
 | Tracks, plans, logs, reviews | `<crew-data>/tracks/`, `<crew-data>/plan/`, `<crew-data>/logs/`, `<crew-data>/reviews/` |
@@ -44,10 +46,12 @@ The same `<crew-data>` is written from every machine and from the web, so git is
 
 | Writer | Allowed targets in `<crew-data>` | Commit prefix |
 |---|---|---|
-| Jarvis | everything except `memory/kai/`, `memory/mira/` and `memory/ren/` (he may append to their `inbox.md`) | `jarvis: ` |
+| Jarvis | everything except `memory/kai/`, `memory/mira/`, `memory/ren/`, `memory/vera/` and `memory/lumi/` (he may append to their `inbox.md`) | `jarvis: ` |
 | Kai | `memory/kai/**` · `mistakes/` (in the `mistake` skill's format) · the progress section of the tech track in `tracks/` | `kai: ` |
 | Mira | `memory/mira/**` · `notes/<language>/**` · `vocab/**` · in the language track: test history rows, diagnosis entries and the leak list · `mistakes/`. Strategy, session shape and practice plan: **propose only**; Jarvis applies them at the weekly review after the user approves | `mira: ` |
 | Ren | `memory/ren/**` · `evals/**` · any agent's `memory/<agent>/inbox.md` (append a request only) · `notes/ai/**` · the progress section of the AI track in `tracks/` · `mistakes/`. Changes to another agent, a skill or `core/` in `<crew>`, or to other `<crew-data>` files: **propose only**, applied after the user approves | `ren: ` |
+| Vera | `memory/vera/**`, only after the user approves the text; general lessons only, never company code, names or ticket text. Nothing in the repo she checks | `vera: ` |
+| Lumi | `learn/**` for public topics outside the Tracks, without asking · marking a request from Jarvis done in `memory/lumi/inbox.md`, without asking · the rest of `memory/lumi/**`, only after the user approves the text; general lessons only, never company code, names or ticket text · her pages in the home folder's `explanations/`. Nothing in the repo she explains | `lumi: ` |
 | Kai, Mira | may also append a request to `memory/ren/inbox.md` | their own prefix |
 | Kai, Mira, Ren | may also append a proposal to `plan/proposals.md` (one line: date, from, change, evidence, review it's for) | their own prefix |
 

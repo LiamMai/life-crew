@@ -41,6 +41,8 @@ The goal is a working first Daily Plan in about 20 minutes, without the user edi
 
 - A language Track → Mira. Make `memory/mira/<language>/profile.md` from `memory/mira/profile-template.md`: target and exam, first language, current level guess. Mira runs a placement check in her first Session.
 - A technical Track, or engineering work → Kai. Note the stack and the target role.
+- An AI Track, or agents they want reviewed → Ren. Code they review or ship → Vera.
+- Lumi is on by default: she explains anything, and teaches topics outside the Tracks. Fill in "First language" in the config, because her pages use it as their second language.
 - Ask if the user wants to rename any crew member (names only; the roles stay).
 
 ## 5. Career (optional, → "Target role")

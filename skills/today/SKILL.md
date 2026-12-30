@@ -27,6 +27,12 @@ Paths start from the roots in `<crew>/core/paths.md`. All files below are in `<c
      3. **Core / finish:** same table shape.
      4. One line on what to report at the Check-in.
      Mark any number that isn't from the program or a source as your estimate.
-6. Write the plan to `logs/<today>.md` under `## Daily Plan` (the format is in `logs/README.md`).
-7. Reply with a short table (time · Track · Session, plus a Downtime row). Show any workout detail in the reply too. Add **one line of motivation tied to real progress** from the logs or tracks. No generic quotes.
-8. Commit and push (`jarvis: today <date>`).
+6. **Lumi's page** (at most one a day, 0 extra minutes; skip this step if `crew.config.md` → Crew says Lumi is not active). Go through today's Sessions in Track order. For each Session check the three conditions below, top to bottom, and stop at the first match. If several Points match, take the one missed most recently.
+   - The user failed or half-passed a check question on the idea the Session uses (the Track's Progress, a concept's "Last check", the last logs).
+   - An Open Point of today's round was missed on 2 or more different days in the last 7 days (from the logs).
+   - The Session starts a big new idea (a new topic, a new course section, a new stage of a curriculum).
+
+   Then ask Lumi for one page on that one idea, and add it to the Session's row: _"Lumi's page (5 min, inside this Session): `<file>`"_. The 5 minutes come out of the last step of the same Session, never out of the Minimum; write in the row what got shorter. Leave out her "teach me" line. If she can't be started, read `<crew>/agents/lumi.md` and follow it, or append the request to her inbox and leave the page out. No match → no page; that is the normal day. Never in Downtime, never before the Minimum, never on a light or tired day, never on a Mock Test. If the last Check-in is missing, plan the page but say it drops first if the user is tired.
+7. Write the plan to `logs/<today>.md` under `## Daily Plan` (the format is in `logs/README.md`).
+8. Reply with a short table (time · Track · Session, plus a Downtime row). Show any workout detail in the reply too. Add **one line of motivation tied to real progress** from the logs or tracks. No generic quotes.
+9. Commit and push (`jarvis: today <date>`).

@@ -14,6 +14,10 @@ Personal sources (a course, a book you own, a local market report, your country'
 - **Kirschner, Sweller & Clark (2006), "Why Minimal Guidance During Instruction Does Not Work", _Educational Psychologist_ 41(2).** Novices learn more from guided instruction and worked examples; the advantage shrinks with expertise. Basis for "watch or read worked examples first, build later" on a new topic. _(peer-reviewed review)_
 - **Murphy et al. (2022), "Learning in double time", _Applied Cognitive Psychology_ 36(1).** Lecture video at 1.5× to 2× costs little comprehension; past 2× it drops. Use the saved time for retrieval. _(peer-reviewed)_
 - **LearnHarness, "Teaching methodology" and "Architecture" docs.** Probe the goal and what the learner knows, plan the shortest path, teach one step with one check, practise with the smallest hint, keep a map later sessions read. Basis for the `lesson` skill; the 4-rung hint ladder and 3-question probe are the crew's choices. https://github.com/amosblomqvist/learnharness _(open-source design, medium trust)_
+- **Agarwal, Nunes & Blunt (2021), "Retrieval Practice Consistently Benefits Student Learning".** 50 classroom experiments: recalling beats re-reading, more so with feedback. Basis for the look back in Lumi's lessons. _(peer-reviewed review)_
+- **Pan & Rickard (2018), "Transfer of Test-Enhanced Learning", _Psychological Bulletin_.** Recall also helps on new questions (d = 0.40), strongest for application and inference. Basis for "try it" with a new case. _(meta-analysis)_
+- **Tetzlaff et al. (2025), "A cornerstone of adaptivity", _Learning and Instruction_.** Full guidance helps beginners (d = +0.51) and hinders people who know the area (d = −0.43). Basis for "less help as they grow". _(meta-analysis)_
+- **Schroeder & Kucera (2022), "Refutation Text Facilitates Learning".** Naming a wrong belief, saying it is wrong and explaining why helps (g = 0.41). Basis for "the common mistake". https://link.springer.com/article/10.1007/s10648-021-09656-z _(meta-analysis)_
 
 ## Language learning
 

@@ -13,7 +13,7 @@ Private data for [life-crew](https://github.com/LiamMai/life-crew). Keep this re
 | `logs/` | one file per day: Daily Plan + Check-in | Jarvis |
 | `reviews/` | one file per week | Jarvis |
 | `mistakes/` | Mistake Reviews and Recall Checks | Jarvis, Kai, Mira |
-| `notes/`, `learn/`, `vocab/` | lesson sheets, knowledge maps, Question Banks, vocab | Jarvis, Mira, Kai |
+| `notes/`, `learn/`, `vocab/` | lesson sheets, knowledge maps, Question Banks, vocab | Jarvis, Mira, Kai, Lumi |
 | `career/` | projects, stories, pitch, CV copy, Company Scorecard, interviews, Cases | Jarvis, Kai |
 | `memory/<agent>/` | each agent's rules, inbox, goals and lessons | that agent |
 

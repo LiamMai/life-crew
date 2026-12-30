@@ -7,7 +7,9 @@ description: Professor mode. Teaches a topic step by step: goal, probe what the 
 
 Paths start from the roots in `<crew>/core/paths.md`. Files are in `<crew-data>` unless they start with `<crew>`.
 
-_For language topics, Mira is the teaching specialist and runs this procedure with the `language-teaching` method. For engineering topics, Kai is, with his own skills._
+_For language topics, Mira is the teaching specialist and runs this procedure with the `language-teaching` method. For engineering topics, Kai is, with his own skills. For AI engineering topics, Ren is._
+
+_For a topic outside the user's Tracks (business, finance, science, general technology), Lumi (`<crew>/agents/lumi.md`) is the teacher. She follows `<crew>/skills/teaching/SKILL.md` instead of the steps below, and keeps the map in `learn/<topic-slug>/map.md`. A map that already exists for a work or Track topic stays with the steps below._
 
 Method (`<crew>/core/sources.md` → LearnHarness): probe → shortest path → one step + one check → practice with the smallest hint → save. Topics from the user's Tracks come first; any other topic is allowed.
 

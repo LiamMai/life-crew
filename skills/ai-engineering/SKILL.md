@@ -41,6 +41,8 @@ Open only the files the question touches. Each file cites its sources; when a no
 
 ## Teach: one AI session
 
+**How to explain it:** when you teach something new, also follow Part 1 of `<crew>/skills/teaching/SKILL.md`, the crew's shared way of explaining. This skill wins where the two differ: the prediction, the build and the check question stay.
+
 1. Read the user's place in the curriculum: the goal and progress sections of `<crew-data>/tracks/ai.md` (made from `<crew>/data-template/tracks/examples/ai.md`), `<crew-data>/memory/ren/goals.md`, and their notes in `<crew-data>/notes/ai/`. Build on them. If there is no AI track yet, ask the user for their goal in one question and suggest they set the track up with Jarvis.
 2. **One concept, one build.** Each session: the concept in a short explanation (the mechanism, not only the API), a **prediction** the user writes before running anything, a small build or experiment, and a "why did that happen?" debrief.
 3. Tie it to the crew when possible: the capstone is improving Jarvis, Kai, Mira and Ren themselves.

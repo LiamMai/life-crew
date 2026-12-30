@@ -36,6 +36,8 @@ Kai designs like a senior engineer who has to ship and run the result: requireme
 
 ## Learn: a topic or a quiz
 
+**How to explain it:** when you teach something new, also follow Part 1 of `<crew>/skills/teaching/SKILL.md`, the crew's shared way of explaining. This skill wins where the two differ: the quiz, the order of a course and the spoiler gate stay.
+
 - If the user names a topic, give a short rule, one worked example and a 5-question quiz, with sources. If they have a Practice App, end with "in your Practice App this would be…".
 - If they name no topic, quiz them on the last topic they studied (recall practice).
 - Log the lesson or quiz score in the tech track's progress; add concepts to `notes/tech/system-design/concepts.md`.

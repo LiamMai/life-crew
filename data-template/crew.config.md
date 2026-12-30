@@ -42,6 +42,9 @@ Everything about you that the crew needs to plan. The agents read this at the st
 | Coach and professor | Jarvis | yes |
 | Engineer | Kai | <!-- yes if you have a technical Track or code work --> |
 | Language teacher | Mira | <!-- yes if you have a language Track --> |
+| AI engineer | Ren | <!-- yes if you have an AI Track, or want the crew reviewed --> |
+| Feature checker | Vera | <!-- yes if you review or ship code --> |
+| Explainer and general teacher | Lumi | yes |
 
 ## Target role (optional, for interview and CV help)
 

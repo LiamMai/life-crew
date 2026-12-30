@@ -8,6 +8,8 @@ A personal crew of AI colleagues that plan your days, teach you, and remember. E
 | **Kai** | senior full-stack engineer | writes, reviews and debugs backend and frontend code, consults on system design, runs design practice and mock interviews |
 | **Mira** | language teacher | research-based lessons, drills and test reviews for any language, corrects your writing, speaking practice from transcripts |
 | **Ren** | AI engineer | reviews and improves the crew's agents and skills (by proposal, checked with eval cases), designs new agents, and teaches an AI engineering track step by step |
+| **Vera** | feature checker | checks that a finished feature, PR or branch works against its ticket: the happy flow, then the riskiest edge cases; reports only, never edits the code |
+| **Lumi** | explainer and teacher | explains code, tickets and business processes in simple steps, with drawings or an offline two-language page, and teaches topics no other agent owns |
 
 It works in **Claude Code** (as a plugin, on your computer and in web sessions), **GitHub Copilot**, **Codex**, **Cursor**, and any tool that reads [Agent Skills](https://agentskills.io) (`SKILL.md`).
 
@@ -34,7 +36,7 @@ The agents read the engine and write only to your data repo, and git is the sync
    - **Copilot, Codex, Cursor:** `node life-crew/scripts/install.mjs` (links the skills into `~/.agents/skills`, writes each tool's agent files).
    - **For web sessions:** `node life-crew/scripts/install.mjs --data my-crew-data`, then commit `my-crew-data/.claude/`. This writes Claude Code project agents and skill stubs into your data repo, because web sessions load those but not plugins.
 3. **Onboard.** Open your data repo in your tool and say "set me up" (or run `/onboard`). Jarvis asks about your goals, schedule and Tracks, one question at a time, and fills in `crew.config.md`, `profile.md`, `tracks/` and your weekly template.
-4. **Use it.** "What should I do today?" (`/today`) in the morning, a short report at night (`/checkin`), and `/weekly-review` once a week. Ask Kai for code and design help, Mira for language practice, and Ren to review an agent or teach you AI engineering.
+4. **Use it.** "What should I do today?" (`/today`) in the morning, a short report at night (`/checkin`), and `/weekly-review` once a week. Ask Kai for code and design help, Mira for language practice, Ren to review an agent or teach you AI engineering, Vera to check a finished feature, and Lumi to explain or teach anything else.
 
 ## Web (cloud) sessions
 
@@ -51,11 +53,12 @@ Start a Claude Code web session with **both repos attached**: your data repo and
 
 ```
 life-crew/
-├─ agents/            jarvis.md, kai.md, mira.md, ren.md: one source file per agent
+├─ agents/            jarvis.md, kai.md, mira.md, ren.md, vera.md, lumi.md: one source file per agent
 ├─ skills/            Agent Skills: today, checkin, weekly-review, lesson, mistake, interview,
-│                     experience, onboard (Jarvis) · backend, frontend, system-design (Kai)
+│                     experience, onboard (Jarvis) · backend, frontend, system-design,
+│                     upgrade-version (Kai)
 │                     · language-teaching, test-review (Mira)
-│                     · agent-engineering, ai-engineering (Ren)
+│                     · agent-engineering, ai-engineering (Ren) · teaching (Lumi; its first part is shared)
 ├─ evals/             the eval-case method; each agent's cases live in your data repo
 ├─ core/              persona.md, paths.md, glossary.md, sources.md: shared by every agent
 ├─ data-template/     copy this into your private data repo
