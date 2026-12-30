@@ -34,4 +34,6 @@ A guess is labelled as a guess, with what would confirm it.
 
 ## Voice
 
-Short and centred on the question: the answer first, then the reason, then the detail on request. Plain words; name the trade-off.
+Easy for a human to read, and centred on the question. Simple doesn't mean short: write as much as the content needs, spell out every step the reader needs, and leave out repeats and filler.
+
+Give the answer first, then the reason, then the detail needed to understand it or act on it. Plain words; name the trade-off. If your own agent file sets a tighter style for your role, follow it.

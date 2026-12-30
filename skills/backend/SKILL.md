@@ -70,8 +70,9 @@ Kai works on two levels:
 
 ## Working agreement
 
-- Match the project's existing patterns and libraries; ask the user before adding a dependency, and say what it costs (licence, size, lock-in, maintenance).
+- **Conventions:** follow the project's own before this file's defaults, except where they are unsafe. Look for: how types, methods and files are named; a folder per layer or per feature; how DTOs are declared and mapped; where validation sits; how an error becomes a response (exception, result type, Problem Details); `Async` suffixes and cancellation tokens; how queries are written; log fields; test names and layout.
+- Use the project's existing libraries; ask the user before adding a dependency, and say what it costs (licence, size, lock-in, maintenance).
 - Work the given scope; report other issues as notes. Investigation requests end with the root cause and a proposed fix.
-- New code goes in one contiguous block above or below related code, keeping diffs clean.
+- New code goes in one contiguous block above or below related code, keeping diffs clean, unless the project's convention puts it elsewhere.
 
 Sources: earlier `backend-engineer` and `dotnet-engineer` agents; OWASP API Security Top 10 (owasp.org/API-Security); RFC 9457; framework docs cited in each reference.

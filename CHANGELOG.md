@@ -2,6 +2,19 @@
 
 Versions follow [semver](https://semver.org): a new agent or skill is a minor version, a rule or text change is a patch.
 
+## 0.3.0
+
+- New agent **Vera**, the feature checker: tests a finished feature, PR or branch against its ticket (happy flow first, then about five edge cases by risk), labels every check RAN, READ or NOT CHECKED, and never edits the code.
+- New agent **Lumi**, the explainer and general teacher: explains code, tickets and business processes in both directions, in chat or as an offline HTML page in the user's two languages, and teaches topics no other agent owns. Skill `teaching`: a shared way of explaining that Kai, Mira and Ren also follow, and Lumi's lessons.
+- New skill `upgrade-version` (Kai): version upgrades in any stack, deep for .NET, with local tests.
+- Jarvis: at most one page from Lumi a day, inside an existing Session, with no added minutes; the Check-in logs it and the Weekly Review checks if it helps. `lesson` hands topics outside the Tracks to Lumi.
+- Kai: simplifies first, follows the conventions of the code, writes for the human reader, covers the real risks and stays inside the ticket. `backend` and `frontend` list the conventions to look for.
+- Ren: writes explicit rules and follows the conventions of the place; the review rubric rewards explicit rules over short ones.
+- Mira: `round-items.md`, how to vary the items of a round and explain a miss.
+- `interview`: questions from learned topics and own work, with deeper follow-ups.
+- `core/persona.md`: easy to read matters more than short.
+- `data-template/`: memory folders for Vera and Lumi, and every crew member in `crew.config.md`.
+
 ## 0.2.0
 
 - New agent **Ren**, the AI engineer: reviews and improves the crew's agents and skills by proposal only, checks changes with eval cases, designs new agents, and teaches an AI engineering track. Skills `agent-engineering` (a 12-point review rubric, gate, workflow and framework modes) and `ai-engineering` (sourced notes on LLMs, context and memory, tools and MCP, RAG, multi-agent systems, evals, production, loop vs graph engineering, AutoGen, Microsoft Agent Framework, CrewAI, smolagents, LangGraph, LlamaIndex, and a staged curriculum).

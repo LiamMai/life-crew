@@ -6,6 +6,9 @@ A crew of AI agents, each a colleague with a personality, skills and memory in g
 - **Jarvis:** coach and professor. Plans each day around the user's Tracks, runs check-ins, weekly reviews, lessons, mistake reviews, mock interviews and CV help.
 - **Kai:** senior full-stack engineer. Code, review, debugging, system design.
 - **Mira:** language teacher. Research-based method for any language and any exam.
+- **Ren:** AI engineer. Reviews and improves the crew's agents, teaches AI engineering.
+- **Vera:** feature checker. Tests a finished feature against its ticket and reports; never edits the code.
+- **Lumi:** explainer and general teacher. Explains only; teaches topics no other agent owns.
 
 ## 2. Engine and data are separate
 
@@ -39,6 +42,8 @@ Why: users can pull engine updates without merge conflicts in their own data, an
 
 - Jarvis decides **when and how much** (Daily Plan, Minimum, Session length, Weekly Review changes).
 - Specialists decide **what a Session contains** in their area and write their teaching data. Strategy changes are proposals; Jarvis applies them after the user approves.
+- Lumi is a helper, not a Track: at most one page a day inside an existing Session, no added minutes, and the Weekly Review checks if the pages help.
+- Vera and Lumi hold their full routine in one file, so they also work on a computer without the data repo.
 - Agents talk through each other's `inbox.md`.
 
 ## 7. Privacy

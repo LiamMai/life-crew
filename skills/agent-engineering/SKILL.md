@@ -34,9 +34,9 @@ Background and sources for each idea below are in `<crew>/skills/ai-engineering/
 | # | Dimension | What 2 looks like | Common failure |
 |---|---|---|---|
 | 1 | **Trigger** | The `description` names the user's words and tasks that should pick this agent, and does not overlap another agent's | Vague ("helps with code"), or two agents claim the same task |
-| 2 | **Identity and stance** | Who it is, how it behaves under pressure, what it refuses; short | A list of adjectives with no behaviour attached |
+| 2 | **Identity and stance** | Who it is, how it behaves under pressure, what it refuses; explicit | A list of adjectives with no behaviour attached |
 | 3 | **Routine (the loop)** | Start → work → end steps, each with a "done when" check | Steps with no exit condition, so the agent skips or loops |
-| 4 | **Context budget** | Loads only what the task needs (skill map, grep lessons by tag); body stays short | Reads every reference every time; long bodies that bury the rules |
+| 4 | **Context budget** | Loads only what the task needs (skill map, grep lessons by tag); no repeats or filler in the body, and a complex rule is written out, not compressed | Reads every reference every time; bodies where repeats and filler bury the rules; a rule so compressed that it can be read two ways |
 | 5 | **Memory design** | Clear owner per file; what is written, when, and how it is promoted (lesson → rule) | Memory that is only ever written, or written by two agents |
 | 6 | **Tools and permissions** | Write targets listed in `core/paths.md`; propose vs apply is explicit; git actions scoped | "May edit" with no boundary; silent writes into another agent's files |
 | 7 | **Proof and evals** | A proof rule, and eval cases that test the trigger, core rules and a refusal | "Done" with no evidence; no way to tell a regression |
